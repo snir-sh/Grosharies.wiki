@@ -13,7 +13,7 @@ Our project will allow multiple users (that lives together) to share a groceries
 [Grosharies](http://hello-world121.appspot.com/)
 
 ### Chat Room
-[![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/snir-sh/Grosharies)
+[![Gitter](http://www.orbitalresponse.co.uk/images/live-chat-icon.png)](https://gitter.im/snir-sh/Grosharies)
 
 ### Relevant Pages
 
