@@ -24,5 +24,5 @@ We will communicate via different platforms such as Gitter, E-Mails, conference 
 |  Iterations   |      TBD      |
 
 ##Risks Management
-*Force of habit:  Creating a simple and easy to use interface.
+* Force of habit:  Creating a simple and easy to use interface.
 *
