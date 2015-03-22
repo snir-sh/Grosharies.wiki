@@ -10,7 +10,7 @@ Our project will allow multiple users (that lives together) to share a groceries
 
 
 ### Current Distribution
-coming soon
+[Grosharies](http://hello-world121.appspot.com/)
 
 ### Relevant Pages
 
