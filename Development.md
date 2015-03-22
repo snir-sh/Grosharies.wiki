@@ -2,6 +2,7 @@
 **We will implement our project by using:**
 * Python
 * C# 
+* CSS
 * Visual Studio
 
 ###Product Distribution
