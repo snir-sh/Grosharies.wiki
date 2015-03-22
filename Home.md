@@ -16,13 +16,13 @@ Our project will allow multiple users (that lives together) to share a groceries
 
 [Team Page](https://github.com/snir-sh/Grosharies/wiki/Team)
 
-[Project Chat Room](https://gitter.im/snir-sh/Grosharies)
+[Chat Room](https://gitter.im/snir-sh/Grosharies)
 
 [Development Page](https://github.com/snir-sh/Grosharies/wiki/Development)
 
-[Project Idea Document](https://www.dropbox.com/s/46n05sv15sqpdzh/Grosharies.docx?dl=0)
+[Idea Document](https://www.dropbox.com/s/46n05sv15sqpdzh/Grosharies.docx?dl=0)
 
-[Project Presentation](https://www.dropbox.com/s/8exxknthtxqmnlq/Grosharies.pptx?dl=0)
+[Presentation](https://www.dropbox.com/s/8exxknthtxqmnlq/Grosharies.pptx?dl=0)
 
 [Inception Page](https://github.com/snir-sh/Grosharies/wiki/Inception)
 
