@@ -1,8 +1,10 @@
 ## Team Members:
-* _Ben Nakash_
-* _Snir Shilderman_
-* _Elad Mizrahi_
-* _Ilya Shmilove_
+| Name | Email | Github Username |
+|-------------------|-------------------------|-------------------|
+| _Ben Nakash_ | ben.nakash@gmail.com | ben-nakash |
+| _Snir Shilderman_ | sshilderman@gmail.com | snir-sh |
+| _Elad Mizrahi_ | eladmz@gmail.com | eladmz |
+| _Ilya Shmilove_ | shmilove89@gmail.com | shmilove |
 
 ### Our Customer:
 Mor Ariam -  A student from the Hebrew University that is interested in our project.
