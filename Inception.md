@@ -25,4 +25,4 @@ We will communicate via different platforms such as Gitter, E-Mails, conference 
 
 ##Risks Management
 * Force of habit:  Creating a simple and easy to use interface.
-*
+* Data synchronization: Will be solved by using process synchronization.
