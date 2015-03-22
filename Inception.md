@@ -8,4 +8,4 @@ Also, we will plan our next steps and give different assignments to each one of 
 We will communicate via different platforms such as Gitter, E-Mails, conference calls and Mumble.
 
 ##Development Process 
-![](http://i15.photobucket.com/albums/a364/eladmz/cycle.jpg)
+![](http://i15.photobucket.com/albums/a364/eladmz/cycle_1.jpg)
