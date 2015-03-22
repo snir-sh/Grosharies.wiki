@@ -1,4 +1,4 @@
-## Teammates:
+## Team Members:
 * _Ben Nakash_
 * _Snir Shilderman_
 * _Elad Mizrahi_
