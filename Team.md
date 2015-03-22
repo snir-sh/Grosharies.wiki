@@ -5,7 +5,7 @@
 * _Ilya Shmilove_
 
 ### Our Customer:
-Mor Ariam -  A student from the university who interested in our project.
+Mor Ariam -  A student from the Hebrew University that is interested in our project.
 
 ### Sponsers:
 * robi-y
