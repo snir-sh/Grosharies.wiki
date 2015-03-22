@@ -1,10 +1,10 @@
 ## Team Members:
 | Name | Email | Github Username |
 |-------------------|-------------------------|-------------------|
-| _Ben Nakash_ | ben.nakash@gmail.com | ben-nakash |
-| _Snir Shilderman_ | sshilderman@gmail.com | snir-sh |
-| _Elad Mizrahi_ | eladmz@gmail.com | eladmz |
-| _Ilya Shmilove_ | shmilove89@gmail.com | shmilove |
+| Ben Nakash | ben.nakash@gmail.com | [ben-nakash](https://github.com/ben-nakash) |
+| Snir Shilderman | sshilderman@gmail.com | [snir-sh](https://github.com/snir-sh) |
+| Elad Mizrahi | eladmz@gmail.com | [eladmz](https://github.com/eladmz) |
+| Ilya Shmilove | shmilove89@gmail.com | [shmilove](https://github.com/shmilove) |
 
 ### Our Customer:
 Mor Ariam -  A student from the Hebrew University that is interested in our project.
