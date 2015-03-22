@@ -15,7 +15,7 @@ Mor Ariam -  A student from the university who interested in our project.
 Maintaining high motivation while pursuing our goal to ease peoples lives.
 
 ###Communication:
-Our team will communicate in ways such as:
+Our team will communicate in the following ways:
 * Phone
 * Gitter
 * Mail
