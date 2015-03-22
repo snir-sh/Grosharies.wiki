@@ -12,11 +12,12 @@ Our project will allow multiple users (that lives together) to share a groceries
 ### Current Distribution
 [Grosharies](http://hello-world121.appspot.com/)
 
+### Chat Room
+[![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/snir-sh/Grosharies)
+
 ### Relevant Pages
 
 [Team Page](https://github.com/snir-sh/Grosharies/wiki/Team)
-
-[Chat Room](https://gitter.im/snir-sh/Grosharies)
 
 [Development Page](https://github.com/snir-sh/Grosharies/wiki/Development)
 
