@@ -1,4 +1,4 @@
-# **Welcome to Grosharies!**
+# **Welcome to Grosharies Wiki!**
 ![](http://i15.photobucket.com/albums/a364/eladmz/newlogo_small.jpg)
 ### About The Project
 This project is part of Software Engineering course at JCE (details [here](https://github.com/jce-il/se-class/wiki)).
