@@ -10,7 +10,7 @@ Our project will allow multiple users (that lives together) to share a groceries
 
 
 ### Current Distribution
-[Grosharies](http://hello-world121.appspot.com/)
+[![Grosharies](http://i15.photobucket.com/albums/a364/eladmz/enter.jpg)](http://hello-world121.appspot.com/)
 
 ### Chat Room
 [![Gitter](http://www.orbitalresponse.co.uk/images/live-chat-icon.png)](https://gitter.im/snir-sh/Grosharies)
