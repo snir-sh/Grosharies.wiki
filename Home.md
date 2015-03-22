@@ -6,7 +6,7 @@ The project's goal is to ease our lives by managing our groceries list.
 
 Today, everyone writing their groceries list on a piece of paper hanging on the fridge, or just simply trying to remember the whole list. We think that this is old-fashioned way to manage the groceries list and we want to offer our users a brand new, highly comfortable way.
 
-Our project will allow multiple users (That lives together) to share a groceries list via web-application that would have access from any computer/mobile device,  
+Our project will allow multiple users (that lives together) to share a groceries list via web-application that would have access from any computer/mobile device. The list will be synchronized between all users, so the users may know what's missing in any given time. 
 
 
 ### Current Distribution
