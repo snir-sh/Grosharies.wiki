@@ -11,8 +11,11 @@ Sponsers:
 robi-y
 melight
 
-Team mates Values: 
+Team Values: 
+maintaining high motivation while pursuing our goal to ease peoples lives.
 
+communication:
+ 
   
 
 
