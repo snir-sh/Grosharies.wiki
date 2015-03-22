@@ -5,5 +5,9 @@ eladmz
 bennakash 
 
 customer:
-Mor Ariam
+Mor Ariam -  a student from the university who interested in our project.
+
+  
+
+
 
