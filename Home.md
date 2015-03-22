@@ -10,6 +10,9 @@ Our project will allow multiple users (That lives together) to share a groceries
 
 
 ### Current Distribution
+coming soon
+
+### Relevant Pages
 
 [Team Page](https://github.com/snir-sh/Grosharies/wiki/Team)
 
