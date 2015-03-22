@@ -15,7 +15,7 @@ We will communicate via different platforms such as Gitter, E-Mails, conference 
 
 ##Project Schedule
 |    To Do      |      Day      |
-| ------------- |:-------------:|
+| ------------- | ------------- |
 |     Idea      |    18/03/15   |
 |  Initiation   |    22/03/15   |
 |      SRS      |      TBD      |
