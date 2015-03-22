@@ -1,22 +1,19 @@
-Team mates:
-shmilove
-snir-sh
-eladmz
-ben-nakash 
+## Teammates:
+1. _Ben Nakash_
+2. _Snir Shilderman_
+3. _Elad Mizrahi_
+4. _Ilya Shmilove_
 
-customer:
-Mor Ariam -  a student from the university who interested in our project.
+### Our Customer:
+Mor Ariam -  A student from the university who interested in our project.
 
-Sponsers:
-robi-y
-melight
+### Sponsers:
+1. robi-y
+2. MeLight
 
-Team Values: 
-maintaining high motivation while pursuing our goal to ease peoples lives.
+###Team Values: 
+Maintaining high motivation while pursuing our goal to ease peoples lives.
 
-communication:
+###Communication:
  
   
-
-
-
