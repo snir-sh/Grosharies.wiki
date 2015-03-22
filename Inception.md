@@ -7,3 +7,5 @@ Also, we will plan our next steps and give different assignments to each one of 
 
 We will communicate via different platforms such as Gitter, E-Mails, conference calls and Mumble.
 
+##Development Process 
+     
