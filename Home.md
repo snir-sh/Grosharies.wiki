@@ -11,4 +11,6 @@ Our project will allow multiple users (from the same house) to share a groceries
 
 ### Current Distribution
 
+Project Chat Room: [gitter https://gitter.im/snir-sh/Grosharies](gitter https://gitter.im/snir-sh/Grosharies)
+
 
