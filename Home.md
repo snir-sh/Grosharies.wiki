@@ -1,5 +1,5 @@
 # **Welcome to Grosharies!**
-![](http://i15.photobucket.com/albums/a364/eladmz/logo_small.jpg)
+![](http://i15.photobucket.com/albums/a364/eladmz/logo_very_small.jpg)
 ### About The Project
 This project is part of Software Engineering course at JCE (details [here](https://github.com/jce-il/se-class/wiki)).
 The project's goal is to ease our lives by managing our groceries list.
