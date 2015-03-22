@@ -10,8 +10,8 @@
 Mor Ariam -  A student from the Hebrew University that is interested in our project.
 
 ### Sponsers:
-* robi-y
-* MeLight
+* [robi-y](https://github.com/robi-y)
+* [MeLight](https://github.com/MeLight)
 
 ###Team Values: 
 Maintaining high motivation while pursuing our goal to ease peoples lives.
