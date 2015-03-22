@@ -16,4 +16,7 @@ Maintaining high motivation while pursuing our goal to ease peoples lives.
 
 ###Communication:
 Our team will communicate in all conventional modern ways such as:
-Phone, Gitter, Mail and Meetings of all the group members.
+* Phone
+* Gitter
+* Mail
+* Group Meetings
