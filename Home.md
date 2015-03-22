@@ -12,5 +12,10 @@ Our project will allow multiple users (from the same house) to share a groceries
 ### Current Distribution
 
 [Project Chat Room](https://gitter.im/snir-sh/Grosharies)
+[Development Page]()
+[Project Idea Document](https://www.dropbox.com/s/46n05sv15sqpdzh/Grosharies.docx?dl=0)
+[Project Presentation](https://www.dropbox.com/s/8exxknthtxqmnlq/Grosharies.pptx?dl=0)
 
+[Team Page](https://github.com/snir-sh/Grosharies/wiki/Team)
+[Inception Page](https://github.com/snir-sh/Grosharies/wiki/Inception)
 
