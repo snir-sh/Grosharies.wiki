@@ -28,3 +28,5 @@ Our project will allow multiple users (that lives together) to share a groceries
 [Inception Page](https://github.com/snir-sh/Grosharies/wiki/Inception)
 
 [User Manual](https://github.com/snir-sh/Grosharies/wiki/UserManual)
+
+[SRS](https://drive.google.com/file/d/0B-1pi9mMfnD8SGdOMVVwYVo0aEk/view?usp=sharing)
