@@ -29,4 +29,4 @@ Our project will allow multiple users (that lives together) to share a groceries
 
 [User Manual](https://github.com/snir-sh/Grosharies/wiki/UserManual)
 
-[SRS](https://drive.google.com/file/d/0B-1pi9mMfnD8SGdOMVVwYVo0aEk/view?usp=sharing)
+[SRS](https://drive.google.com/open?id=0Bw4pM9sEqOAVUExYdDdBLWt2MDA&authuser=0)
