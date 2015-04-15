@@ -1,1 +1,1 @@
-[Software Requirements Specification Doc.](https://drive.google.com/file/d/0B-1pi9mMfnD8SGdOMVVwYVo0aEk/view?usp=sharing)
+[Software Requirements Specification Doc.](https://drive.google.com/open?id=0Bw4pM9sEqOAVUExYdDdBLWt2MDA&authuser=0)
