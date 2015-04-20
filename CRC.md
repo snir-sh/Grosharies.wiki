@@ -1,1 +1,1 @@
-![](https://files.gitter.im/snir-sh/Grosharies/jRum/CRC.jpg)
+https://files.gitter.im/snir-sh/Grosharies/kJIc/CRC.png
