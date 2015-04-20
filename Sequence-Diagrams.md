@@ -1,5 +1,6 @@
-# Add User to Group
+### Add User to Group
 This diagram shows the sequence of events needed to add a user to an existing group.
-
-# Add Product
+![](http://i15.photobucket.com/albums/a364/eladmz/addUser.png)
+### Add Product
 This diagram shows the sequence of events needed to add a product to an existing list.
+![](http://i15.photobucket.com/albums/a364/eladmz/addProduct.png)
