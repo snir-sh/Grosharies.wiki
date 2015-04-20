@@ -1,7 +1,7 @@
-## Introduction
+### Introduction
 This document serves us as a documentation, and a guideline to the implementation of our project, and supply a snapshot of the intended system from multiple points of view. We've taken into account the customer requirments and designed the system according to it.
 
-## Capabilities
+### Capabilities
 | # | Capability | Risk Level if not implemented |  Capability Description |
 |:---------|:---------|:---------|:---------|
 |1| Log in | Critical | To use our software, a user must log in so it would be able to extract the relevant information for the exact user from the database. |
@@ -16,7 +16,7 @@ This document serves us as a documentation, and a guideline to the implementatio
 |10| Change name of a group/list | Low | Changing the name of a group or a list. |
 
 
-## Risks Management
+### Risks Management
 | # | Risk | Level of effect |  Probability | Avoidance steps | Alternative plan |
 |:---------|:---------|:---------|:---------|:---------|:---------|
 |1| Dissatisfaction of the costumer |  High | Low | Working in collaboration with the costumer according to what he needs from the software. |
@@ -24,3 +24,12 @@ This document serves us as a documentation, and a guideline to the implementatio
 |3| Unstable WebService | Low | Low | Test our software and take good care of exceptions handling |
 |4| Lack of time for completing development | High | High | Prioritize tasks by relevance and importance | Splitting the work between the group members according to their skills |
 |5| Programming in python | High | High | Pre-learning python and help each other solving difficult problems | Splitting the tasks according to each one's knowledge |
+
+### Non Functional Requests
+a. Accessibility - Accessible and easy to use design so that it would be comfortable to use.
+b. Backup - Ensure our database safety in case of a data loss event.
+c. Compatibility - Supporting as many browsers from both desktop and mobile.
+d. Documentation - Reasonable documentation with functional specifications.
+e. Extensibility - Adding features and customizations according to user's feedback.
+f. Price - Free of charge, anyone can use.
+g. Privacy - Not allowing access to other user's list to respect their privacy.
