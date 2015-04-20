@@ -5,10 +5,10 @@ This document serves us as a documentation, and a guideline to the implementatio
 | # | Capability | Risk Level if not implemented |  Capability Description |
 |:---------|:---------|:---------|:---------|
 |1| Log in | Critical | To use our software, a user must log in so it would be able to extract the relevant information for the exact user from the database. |
-|2| Create a new group | Critical | In order to create a list, a user must be a member in a group |
+|2| Create a new group | Critical | A user must be a member in a group in order to create a list |
 |3| Add new user to a group | Critical | The main goal of the project is to share the groceries lists between different people. If we won't be able to add users to a group then we miss our goal|
 |4| Create list | Critical | Creating a new groceries list |
-|5| Adding ש product to list | Critical | Adding a new product to a specific list |
+|5| Adding a product to a list | Critical | Adding a new product to a specific list |
 |6| Removing product from a list | Critical | Removing a product from a list |
 |7| Removing a user from a group | Medium | This capability is related only to a group admin, that can decide to remove a certain user from a group |
 |8| Changing products details in a list | Medium | Changing the quantity of a certain product within a list|
