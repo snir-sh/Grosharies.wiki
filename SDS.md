@@ -27,16 +27,12 @@ This document serves us as a documentation, and a guideline to the implementatio
 |6| Bad design of the database | High | Medium | Discussing about the database by all of the group members along the development of the project | If there's time, changing our database to a better stucture to suit our needs |
 
 ### Non Functional Requests
-a. Accessibility - Accessible and easy to use design so that it would be comfortable to use.
-
-b. Backup - Ensure our database safety in case of a data loss event.
-
-c. Compatibility - Supporting as many browsers from both desktop and mobile.
-
-d. Documentation - Reasonable documentation with functional specifications.
-
-e. Extensibility - Adding features and customizations according to user's feedback.
-
-f. Price - Free of charge, anyone can use.
-
-g. Privacy - Not allowing access to other user's list to respect their privacy.
+| # | Requirement | Description |
+|:--------------|:------------------------------------|
+|1| Accessibility | Accessible and easy to use design so that it would be comfortable to use. |
+|2| Backup | Ensure our database safety in case of a data loss event. |
+|3| Compatibility | Supporting as many browsers from both desktop and mobile. |
+|4| Documentation | Reasonable documentation with functional specifications. |
+|5| Extensibility | Adding features and customizations according to user's feedback. |
+|6| Price | Free of charge, anyone can use. |
+|7| Privacy | Not allowing access to other user's list to respect their privacy. |
