@@ -15,11 +15,11 @@ This document serves us as a documentation, and a guideline to the implementatio
 | Change name of a group/list | Low | Changing the name of a group or a list. |
 
 ### [2. Deployment Diagram] (https://github.com/snir-sh/Grosharies/wiki/Deployment-Diagrams)
-
+The deployment diagram describe the hardware devices and software that our program is based upon.
 ### [3. CRC Cards](https://github.com/snir-sh/Grosharies/wiki/CRC) & [Class Diagrams](https://github.com/snir-sh/Grosharies/wiki/Class-Diagrams)
-
+The class diagram is an initial sketch of our program inner class including variables and methods. This will also be an indication of our development progress.
 ### [4. Sequence Diagrams] (https://github.com/snir-sh/Grosharies/wiki/Sequence-Diagrams)
-
+The sequence diagram simulates the software's behavior from one layer to another.
 ### [5. Persistence] (https://github.com/snir-sh/Grosharies/wiki/Persistence)
 
 ### 6. Non Functional Requests
