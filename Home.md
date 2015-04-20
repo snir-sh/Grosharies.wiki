@@ -32,3 +32,13 @@ Our project will allow multiple users (that lives together) to share a groceries
 [SRS](https://drive.google.com/open?id=0Bw4pM9sEqOAVUExYdDdBLWt2MDA&authuser=0)
 
 [SDS](https://github.com/snir-sh/Grosharies/wiki/SDS)
+
+[Class Diagrams](https://github.com/snir-sh/Grosharies/wiki/Class-Diagrams)
+
+[CRC] (https://github.com/snir-sh/Grosharies/wiki/CRC)
+
+[Deployment Diagrams] (https://github.com/snir-sh/Grosharies/wiki/Deployment-Diagrams)
+
+[Persistence] (https://github.com/snir-sh/Grosharies/wiki/Persistence)
+
+[Sequence Diagrams] (https://github.com/snir-sh/Grosharies/wiki/Sequence-Diagrams)
