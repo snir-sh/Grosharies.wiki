@@ -23,3 +23,4 @@ This document serves us as a documentation, and a guideline to the implementatio
 |2| Low security level | Medium | Medium | Using high security development platforms (Java, .NET, MS SQL server) and using advanced encryption methods |
 |3| Unstable WebService | Low | Low | Test our software and take good care of exceptions handling |
 |4| Lack of time for completing development | High | High | Prioritize tasks by relevance and importance | Splitting the work between the group members according to their skills |
+|5| Programming in python | High | High | Pre-learning python and help each other solving difficult problems | Splitting the tasks according to each one's knowledge |
