@@ -29,10 +29,10 @@ This document serves us as a documentation, and a guideline to the implementatio
 ### Non Functional Requests
 | # | Requirement | Description |
 |:--------------|:------------------------------------|:-------|
-|1| Accessibility | Accessible and easy to use design so that it would be comfortable to use. |
+|1| Accessibility | Easy and simple to use design for a better user experience. |
 |2| Backup | Ensure our database safety in case of a data loss event. |
-|3| Compatibility | Supporting as many browsers from both desktop and mobile. |
+|3| Compatibility | Supporting as many browsers from different platforms. |
 |4| Documentation | Reasonable documentation with functional specifications. |
 |5| Extensibility | Adding features and customizations according to user's feedback. |
-|6| Price | Free of charge, anyone can use. |
+|6| Price | Free of charge, anyone can use it. |
 |7| Privacy | Not allowing access to other user's list to respect their privacy. |
