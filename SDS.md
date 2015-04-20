@@ -22,7 +22,7 @@ This document serves us as a documentation, and a guideline to the implementatio
 |1| Dissatisfaction of the costumer |  High | Low | Working in collaboration with the costumer according to what he needs from the software. |
 |2| Low security level | Medium | Medium | Using high security development platforms (Java, .NET, MS SQL server) and using advanced encryption methods |
 |3| Unstable WebService | Low | Low | Test our software and take good care of exceptions handling |
-|4| Lack of time for completing development | High | High | Prioritize tasks by relevance and importance | Splitting the work between the group members according to their skills |
+|4| Lack of time for completing development | High | High | Prioritize tasks by relevance and importance | Splitting the work within the group depending on their knowledge |
 |5| Programming in python | High | High | Pre-learning python and help each other solving difficult problems | Splitting the tasks according to each one's knowledge |
 |6| Bad design of the database | High | Medium | Discussing about the database by all of the group members along the development of the project | If there's time, changing our database to a better stucture to suit our needs |
 
