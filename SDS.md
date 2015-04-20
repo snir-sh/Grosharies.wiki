@@ -24,6 +24,7 @@ This document serves us as a documentation, and a guideline to the implementatio
 |3| Unstable WebService | Low | Low | Test our software and take good care of exceptions handling |
 |4| Lack of time for completing development | High | High | Prioritize tasks by relevance and importance | Splitting the work between the group members according to their skills |
 |5| Programming in python | High | High | Pre-learning python and help each other solving difficult problems | Splitting the tasks according to each one's knowledge |
+|6| Bad design of the database | High | Medium | Discussing about the database by all of the group members along the development of the project | If there's time, changing our database to a better stucture to suit our needs |
 
 ### Non Functional Requests
 a. Accessibility - Accessible and easy to use design so that it would be comfortable to use.
