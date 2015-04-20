@@ -27,9 +27,15 @@ This document serves us as a documentation, and a guideline to the implementatio
 
 ### Non Functional Requests
 a. Accessibility - Accessible and easy to use design so that it would be comfortable to use.
+
 b. Backup - Ensure our database safety in case of a data loss event.
+
 c. Compatibility - Supporting as many browsers from both desktop and mobile.
+
 d. Documentation - Reasonable documentation with functional specifications.
+
 e. Extensibility - Adding features and customizations according to user's feedback.
+
 f. Price - Free of charge, anyone can use.
+
 g. Privacy - Not allowing access to other user's list to respect their privacy.
