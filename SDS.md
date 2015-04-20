@@ -14,3 +14,12 @@ This document serves us as a documentation, and a guideline to the implementatio
 |8| Changing products details in a list | Medium | Changing the quantity of a certain product within a list. |
 |9| Change group admin | Low | In case we won't implement this capability then once created a group, there will be no way to change the admin. |
 |10| Change name of a group/list | Low | Changing the name of a group or a list. |
+
+
+## Risks Management
+| # | Risk | Level of effect |  Probability | Avoidance steps | Alternative plan |
+|:---------|:---------|:---------|:---------|:---------|:---------|
+|1| Dissatisfaction of the costumer |  High | Low | Working in collaboration with the costumer according to what he needs from the software. |
+|2| Low security level | Medium | Medium | Using high security development platforms (Java, .NET, MS SQL server) and using advanced encryption methods |
+|3| Unstable WebService | Low | Low | Test our software and take good care of exceptions handling |
+|4| Lack of time for completing development | High | High | Prioritize tasks by relevance and importance | Splitting the work between the group members according to their skills |
