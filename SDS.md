@@ -28,7 +28,7 @@ This document serves us as a documentation, and a guideline to the implementatio
 
 ### Non Functional Requests
 | # | Requirement | Description |
-|:--------------|:------------------------------------|
+|:--------------|:------------------------------------|:-------|
 |1| Accessibility | Accessible and easy to use design so that it would be comfortable to use. |
 |2| Backup | Ensure our database safety in case of a data loss event. |
 |3| Compatibility | Supporting as many browsers from both desktop and mobile. |
