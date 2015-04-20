@@ -1,1 +1,1 @@
-![](https://files.gitter.im/snir-sh/Grosharies/kh0m/Class.PNG)
+![](https://files.gitter.im/snir-sh/Grosharies/gvsQ/Class.PNG)
