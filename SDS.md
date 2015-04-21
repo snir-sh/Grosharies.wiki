@@ -45,11 +45,11 @@ All the data about our users, groups and lists will be saved to Google Datastore
 
 ### 8. Product Documentation
 ####Log In
-In order to log in to our system a person can choose between 2 ways:
+In order to log in to our system a person can choose between two ways:
 
 1. Register and create a new account in our website. For doing that a user must fulfill a username and a password.
 
-2. Log in using you're Google account through a Google API or by using you're Facebook account via Facebook API.
+2. Log in using you're Google account via Google API or by using you're Facebook account via Facebook API.
 
 
 ####Manage Groups
