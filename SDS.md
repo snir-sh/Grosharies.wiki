@@ -61,8 +61,7 @@ After login the user will have access to manage his own groups, by all the opera
 
 ####FAQ
 
-Q. How can I log in?
-
+Q. How can I log in?<br/>
 A. You can choose to login with your Google/Facebook account, or by supplying a Username and Password if already registered.
 
 
