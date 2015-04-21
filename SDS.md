@@ -42,3 +42,11 @@ All the data about our users, groups and lists will be saved to Google Datastore
 | Lack of time for completing development | High | High | Prioritize tasks by relevance and importance | Splitting the work within the group depending on their knowledge |
 | Programming in python | High | High | Pre-learning python and help each other solving difficult problems | Splitting the tasks according to each one's knowledge |
 | Bad design of the database | High | Medium | Discussing about the database by all of the group members along the development of the project | If there's time, changing our database to a better stucture to suit our needs |
+
+### 8. Product Documentation
+####Log In
+In order to login to our system a person can choose between 2 ways:
+
+1. Register and create a new account in our website. For doing that a user must fulfill a username and a password.
+
+2. Login using you're Google account through a google API or by using you're Facebook account via facebook API.
