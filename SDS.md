@@ -53,11 +53,31 @@ In order to log in to our system a person can choose between 2 ways:
 
 
 ####Manage Groups
-After log in the user will have access to manage his own groups, by all the operations bellow:
+After the log in process, the user will have access to manage his own groups, by all the operations bellow:
 
-1. Add and remove groups. <br/>
+1. Add and remove groups.
 
-2. Add and remove users to existing group. 
+2. Add and remove users to existing group.*
+
+*Only if the user has the permission to do so.
+
+####Manage Lists
+After choosing a group, the user will be able to view the lists related to the selected group. The user will be provided with the following operations:
+
+1. Add and remove lists.*
+
+2. Exit from selected list.
+
+*Only if the user has the permission to do so.
+
+####Manage Products
+After choosing a list, the user will be able to view the products that are in the list. The user will be provided with the following operations:
+
+1. Add and remove products.*
+
+2. Add and remove users from the list.*
+
+*Only if the user has the permission to do so.
 
 ####FAQ
 **Q.** How can I log in? <br/>
