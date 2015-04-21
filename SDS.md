@@ -91,3 +91,6 @@ After choosing a list, the user will be able to view the products that are in th
 
 **Q.** Is it possible to access your system via mobile phones? <br/>
 **A.** Yes, but at the moment we don't have a mobile application, so you can access it through your browsers like Chrome/Firefox/Safari.
+
+**Q.** If I'm a member in a group and i created a new List, can I decide who can use that list?  <br/>
+**A.** Yes, if u created the list that makes u the List admin, and u can decide who is viewer and who is partner on your list. 
