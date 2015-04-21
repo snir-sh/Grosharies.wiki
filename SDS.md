@@ -58,3 +58,22 @@ After login the user will have access to manage his own groups, by all the opera
 1. Add and remove groups.
 
 2. Add and remove users to existing group.
+
+####FAQ
+
+Q. How can I log in?
+
+A. You can choose to login with your Google/Facebook account, or by supplying a Username and Password if already registered.
+
+
+Q. Can I add new people to a group after I already created it?
+
+A. Of course! you can add as many people as you want even after creating the group.
+
+Q. If i'm a member in a group which has another person as a manager, can I still add new people to it?
+
+A. Yes. But they won't be added untill the group's admin confirm it.
+
+Q. Is it possible to access your system via mobile phones?
+
+A. Yes, but at the moment we don't have a mobile application, so you can access it through your browsers like Chrom/Firefox/Safari.
