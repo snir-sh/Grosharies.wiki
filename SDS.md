@@ -95,3 +95,5 @@ After choosing a list, the user will be able to view the products that are in th
 **Q.** Is it possible to access your system via mobile phones? <br/>
 **A.** Yes, but at the moment we don't have a mobile application, so you can access it through your browsers like Chrome/Firefox/Safari.
 
+**Q.** Can i leave a group even if i'm the manager? <br/>
+**A.** Yes, it is possible, but if you want to keep the group you will have to choose a new manager instead. Otherwise the group will be deleted permanently.
