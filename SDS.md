@@ -38,22 +38,22 @@ All the data about our users, groups and lists will be saved to Google Datastore
 |:---------|:---------|:---------|:---------|:---------|
 | Dissatisfaction of the costumer |  High | Low | Working in collaboration with the costumer according to what he needs from the software. |
 | Low security level | Medium | Medium | Using high security development platforms (Java, .NET, MS SQL server) and using advanced encryption methods |
-| Unstable WebService | Low | Low | Test our software and take good care of exceptions handling |
+| Unstable Web Service | Low | Low | Test our software and take good care of exceptions handling |
 | Lack of time for completing development | High | High | Prioritize tasks by relevance and importance | Splitting the work within the group depending on their knowledge |
 | Programming in python | High | High | Pre-learning python and help each other solving difficult problems | Splitting the tasks according to each one's knowledge |
-| Bad design of the database | High | Medium | Discussing about the database by all of the group members along the development of the project | If there's time, changing our database to a better stucture to suit our needs |
+| Bad design of the database | High | Medium | Discussing about the database by all of the group members along the development of the project | If there's time, changing our database to a better structure to suit our needs |
 
 ### 8. Product Documentation
 ####Log In
-In order to login to our system a person can choose between 2 ways:
+In order to log in to our system a person can choose between 2 ways:
 
 1. Register and create a new account in our website. For doing that a user must fulfill a username and a password.
 
-2. Login using you're Google account through a google API or by using you're Facebook account via facebook API.
+2. Log in using you're Google account through a Google API or by using you're Facebook account via Facebook API.
 
 
 ####Manage Groups
-After login the user will have access to manage his own groups, by all the operations bellow:
+After log in the user will have access to manage his own groups, by all the operations bellow:
 
 1. Add and remove groups.
 
@@ -61,13 +61,13 @@ After login the user will have access to manage his own groups, by all the opera
 
 ####FAQ
 **Q.** How can I log in? <br/>
-**A.** You can choose to login with your Google/Facebook account, or by supplying a Username and Password if already registered.
+**A.** You can choose to log in with your Google/Facebook account, or by supplying a Username and Password if already registered.
 
 **Q.** Can I add new people to a group after I already created it? <br/>
 **A.** Of course! you can add as many people as you want even after creating the group.
 
-**Q.** If i'm a member in a group which has another person as a manager, can I still add new people to it? <br/>
-**A.** Yes. But they won't be added untill the group's admin confirm it.
+**Q.** If I'm a member in a group which has another person as a manager, can I still add new people to it? <br/>
+**A.** Yes. But they won't be added until the group's admin confirm it.
 
 **Q.** Is it possible to access your system via mobile phones? <br/>
-**A.** Yes, but at the moment we don't have a mobile application, so you can access it through your browsers like Chrom/Firefox/Safari.
+**A.** Yes, but at the moment we don't have a mobile application, so you can access it through your browsers like Chrome/Firefox/Safari.
