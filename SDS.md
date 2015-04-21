@@ -87,7 +87,7 @@ After choosing a list, the user will be able to view the products that are in th
 **A.** Of course! you can add as many people as you want even after creating the group.
 
 **Q.** If I'm a member in a group and i created a new list, can I decide who can use the list?  <br/>
-**A.** Yes, if u created the list that makes you the list admin, and you can decide who is viewer and who is partner on your list. 
+**A.** Yes, if you created the list, you become the list admin. The list admin can decide who is viewer and who is partner on your list. 
 
 **Q.** If I'm a member in a group which has another person as a manager, can I still add new people to it? <br/>
 **A.** Yes. But they won't be added until the group's admin confirm it.
