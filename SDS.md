@@ -21,7 +21,7 @@ The class diagram is an initial sketch of our program inner classes including va
 ### [4. Sequence Diagrams] (https://github.com/snir-sh/Grosharies/wiki/Sequence-Diagrams)
 The sequence diagram simulates the software's behavior between the different layers.
 ### [5. Persistence] (https://github.com/snir-sh/Grosharies/wiki/Persistence)
-All of the systems data about our users, groups and lists will be saved to Google Datastore.
+All the data about our users, groups and lists will be saved to Google Datastore.
 ### 6. Non Functional Requests
 | Requirement | Description |
 |:------------------------------------|:-------|
