@@ -52,7 +52,7 @@ In order to login to our system a person can choose between 2 ways:
 2. Login using you're Google account through a google API or by using you're Facebook account via facebook API.
 
 
-### Manage Groups
+####Manage Groups
 After login the user will have access to manage his own groups, by all the operations bellow:
 
 1. Add and remove groups.
