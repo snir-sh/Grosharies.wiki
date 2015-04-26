@@ -11,3 +11,6 @@ Our milestones for the project - it's what we're hopping to achieve in the next 
 
 ####[Issues](https://github.com/snir-sh/Grosharies/issues?q=is%3Aopen+is%3Aissue)
 Our assignments for each milestone - every assignment has priority (high-medium-low).
+
+####[Bug Report](https://github.com/snir-sh/Grosharies/wiki/Bug-Report)
+Please refer to the dedicated page for bug report.
