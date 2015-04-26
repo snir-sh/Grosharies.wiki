@@ -1,4 +1,11 @@
-Planning the project's assignments, building a prototype, studying the needed development tools and learning how to use Git - these are our main goals for this iteration.
+On this iteration our main goals will be:
+
+**1.** Planning the project's assignments.
+**2.** Building a prototype.
+**3.** Studying the needed development tools
+**4.** Learning how to use Git.
 
 [Milestones](https://github.com/snir-sh/Grosharies/milestones)
+
 [Issues](https://github.com/snir-sh/Grosharies/issues?q=is%3Aopen+is%3Aissue)
+
