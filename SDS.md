@@ -44,3 +44,4 @@ All the data about our users, groups and lists will be saved to Google Datastore
 | Bad design of the database | High | Medium | Discussing about the database by all of the group members along the development of the project | If there's time, changing our database to a better structure to suit our needs |
 
 ### [8. User Manual](https://github.com/snir-sh/Grosharies/wiki/User-Manual)
+Product documentation and Q&A.
