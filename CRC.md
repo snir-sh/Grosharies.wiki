@@ -1,1 +1,1 @@
-![](https://files.gitter.im/snir-sh/Grosharies/Jp8r/CRC.png)
+![](https://github.com/snir-sh/Grosharies/blob/master/CRC/CRCCARDS.PNG)
