@@ -4,5 +4,7 @@
 
 ### Tasks Status
 [Open Issues](https://github.com/snir-sh/Grosharies/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+1%3A+MVP%22)
+
 [Closed Issues](https://github.com/snir-sh/Grosharies/issues?utf8=%E2%9C%93&q=is%3Aclose+is%3Aissue+milestone%3A%22Iteration+1%3A+MVP%22+)
+
 [Milestones HuBoard](https://huboard.com/snir-sh/Grosharies#/milestones)
