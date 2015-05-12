@@ -9,7 +9,8 @@ We are very happy with the design and we are hoping that our users will too.
 
 ### Team Cooperation 
 We worked very well together, of course we had some debates about how the User Interface should look so we had a meeting and finally we agreed on everything and started creating the pages and design. <br>
-We believe that working evenly and cooperatively is the most important aspect of this project and trying to do the best to keep it that way. <br><br>
+We believe that working evenly and cooperatively is the most important aspect of this project and trying to do the best to keep it that way.
+
 [About The Team](https://github.com/snir-sh/Grosharies/wiki/Team)
 
 [Teamwork](https://github.com/snir-sh/Grosharies/commits/master)
