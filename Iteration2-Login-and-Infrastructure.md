@@ -11,15 +11,16 @@
 TBA
 
 ### Team Cooperation 
-##### Facebook log in
-Elad Mizrahi
-##### Google+ log in
-Snir Shilderman
-##### Creating Datastore 
-Ilya Shmilove <br>
-Ben Nakash
-##### Optional Implementation
-All team members
+| Priority | Task | Responsible |
+|---------|---------|---------|
+| Critical | Google+ log in | Snir Shilderman |
+| Critical | Facebook log in | Elad Mizrahi |
+| Critical | Creating Datastore | Ben Nakash & Ilya Shmilove |
+| Optional | Create/Remove Group | All team members |
+| Optional | Add/Remove user to/from a group | All team members |
+
+### Unit Test
+In order to complete the iteration successfully we will validate that the datastore data is compatible with the log in API's.
 
 ### Tasks Status
 [Open Issues](https://github.com/snir-sh/Grosharies/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+2%3A+Login+and+Infrastructure%22)
