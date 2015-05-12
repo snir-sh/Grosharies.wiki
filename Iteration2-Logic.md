@@ -13,6 +13,6 @@ We believe that working evenly and cooperatively is the most important aspect of
 ### Tasks Status
 [Open Issues](https://github.com/snir-sh/Grosharies/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+2%3A+Login+and+Infrastructure%22)
 
-[Closed Issues](https://github.com/snir-sh/Grosharies/issues?utf8=%E2%9C%93&q=is%3Aclose+is%3Aissue+milestone%3A%22Iteration+2%3A+Logic%22+)
+[Closed Issues](https://github.com/snir-sh/Grosharies/issues?utf8=%E2%9C%93&q=is%3Aclose+is%3Aissue+milestone%3A%22Iteration+2%3A+Login+and+Infrastructure%22+)
 
 [Milestones HuBoard](https://huboard.com/snir-sh/Grosharies#/milestones)
