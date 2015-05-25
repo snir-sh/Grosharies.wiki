@@ -7,13 +7,7 @@
 TBA
 
 ### Team Cooperation 
-| Priority | Task | Responsible |
-|---------|---------|---------|
-| Critical | Google+ log in | Snir Shilderman |
-| Critical | Facebook log in | Elad Mizrahi |
-| Critical | Creating Datastore | Ben Nakash & Ilya Shmilove |
-| Optional | Create/Remove Group | All team members |
-| Optional | Add/Remove user to/from a group | All team members |
+TBA
 
 ### Tasks Status
 [Open Issues](https://github.com/snir-sh/Grosharies/milestones/Iteration%203:%20Linking%20UI%20with%20our%20DB)
