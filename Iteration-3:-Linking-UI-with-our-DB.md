@@ -1,13 +1,22 @@
 ### Iteration Goal
 ##### Critical
-* Connecting the user interface with datastore (Approx. 25 hours)
-* Testing all the connections made for proper functioning (Approx. 15 hours)
+* Create/Remove a group
+* Connecting/Disconnecting to/from a group
+* Add/Remove members to/from a group
+* Create/View/Edit products list
+* Add/Remove members to/from a list
+* Add/Remove product to/from a list 
+* Meeting with our customer
 
 ### Iteration Result
 TBA
 
 ### Team Cooperation 
-TBA
+| Priority | Task | Responsible |
+|---------|---------|---------|
+| Critical | Create/Remove a group <br> Connecting/Disconnecting to/from a group <br> Add/Remove members to/from a group  | Snir Shilderman & Ben Nakash |
+| Critical | Create/View/Edit products list <br> Add/Remove members to/from a list <br> Add/Remove product to/from a list  | Ilya Shmilove & Elad Mizrahi |
+| Critical | Meeting with our customer | All team members |
 
 ### Tasks Status
 [Open Issues](https://github.com/snir-sh/Grosharies/milestones/Iteration%203:%20Linking%20UI%20with%20our%20DB)
