@@ -8,8 +8,8 @@
 * Implementing the add/remove user to/from a group.
 
 ### Iteration Result
-Now it's possible to login into our website using Facebook & Google+ APIs. In addition, we finished creating our DB along with all the needed functionality. </br>
-We finished all our goals for this iteration and everything works properly.</br>
+Now it's possible to login into our website using Facebook & Google+ APIs. In addition, we finished creating our DB along with all the needed functionality.<br>
+We finished all our goals for this iteration and everything works properly.<br>
 As it seems for now, the development of our project goes just we planned, without any major problems and we hope it would continue that way!
 
 ### Team Cooperation 
