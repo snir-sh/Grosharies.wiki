@@ -14,7 +14,7 @@ TBA
 ### Team Cooperation 
 | Priority | Task | Responsible |
 |---------|---------|---------|
-| Critical | Create/Remove a group <br> Connecting/Disconnecting to/from a group <br> Add/Remove members to/from a group  | Snir Shilderman & Ben Nakash |
+| Critical | Create/Remove a group <br> Connecting/Disconnecting to/from a group <br> Add/Remove members to/from a group  | Snir Shilderman & <br>Ben Nakash |
 | Critical | Create/View/Edit products list <br> Add/Remove members to/from a list <br> Add/Remove product to/from a list  | Ilya Shmilove & Elad Mizrahi |
 | Critical | Meeting with our customer | All team members |
 
