@@ -13,8 +13,8 @@ Now It's possible for out users to do the following actions:
 * Create, delete and manage groups and lists.
 * Add and remove members from groups and lists.
 * Change permissions on lists for users.
-* Add and remove products from a list.<br>
-We managed to implement all our goals in this iteration, and we are ready for the next round.<br><br>
+* Add and remove products from a list.<br><br>
+We managed to implement all of our goals in this iteration, and we are ready for the next round.<br><br>
   
 ### Team Cooperation 
 | Priority | Task | Responsible |
