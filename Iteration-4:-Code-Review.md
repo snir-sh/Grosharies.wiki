@@ -1,12 +1,15 @@
 ### Iteration Goal
-
+* Testing & fixing bugs.
+* UI improvements.
+* Add leaveGroup/leaveList functionality.
+* Meeting with our customer.
 
 ### Iteration Result
 TBD
   
 ### Team Cooperation 
-| Priority | Task | Responsible |
-|---------|---------|---------|
+All issues are divided between all of our group members. In doing so we can help each other wih each task since each one of us has been in charge of different assignments during the project development. <br>
+In case we complete all of our major goals for this iteration, we will try implement more functionalities that are optional and not mandatory.
 
 
 ### Tasks Status
