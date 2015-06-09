@@ -9,11 +9,11 @@
 * Meeting with our customer
 
 ### Iteration Result
-Now It's possible for a user to do the following actions:<br>
-      1. Create, delete and manage groups and lists.<br>
-      2. Add and remove members from groups and lists.<br>
-      3. Change permissions on lists for users.<br>
-      4. Add and remove products from a list.<br>
+Now It's possible for out users to do the following actions:
+* Create, delete and manage groups and lists.
+* Add and remove members from groups and lists.
+* Change permissions on lists for users.
+* Add and remove products from a list.
 We managed to implement all our goals in this iteration, and we are ready for the next round.<br><br>
   
 ### Team Cooperation 
