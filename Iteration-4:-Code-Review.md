@@ -3,6 +3,10 @@
 * UI improvements.
 * Add leaveGroup/leaveList functionality.
 * Meeting with our customer.
+* Mailing system:
+   * Send mail when a person want to contact us.
+   * Add the option of invite friends by mail.
+   * Send mails to all members in a list when all products are marked.
 
 ### Iteration Result
 TBD
