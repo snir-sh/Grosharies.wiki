@@ -9,8 +9,14 @@
    * Send mails to all members in a list when all products are marked.
 
 ### Iteration Result
-TBD
-  
+We successfully finished the implementation of all the desired goals we had for this iteration, among them:
+* A user can now leave a group or a list (a one that he's not an admin of).
+* Finished full implementation of any Email-related functionality such as:
+   * A user can now send an invitation to a friend via Email.
+   * Send us mail through the 'Contact Us' page.
+   * Notify all members of a list by email when all products are marked.
+* Improved our UI by adding custom buttons and a few other changes.  
+
 ### Team Cooperation 
 All issues are divided between all of our group members. In doing so we can help each other wih each task since each one of us has been in charge of different assignments during the project development. <br>
 In case we complete all of our major goals for this iteration, we will try implement more functionalities that are optional and not mandatory.
