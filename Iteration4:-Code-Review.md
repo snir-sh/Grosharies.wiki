@@ -12,7 +12,7 @@
 We successfully finished the implementation of all the desired goals we had for this iteration, among them:
 * A user can now leave a group or a list (a one that he's not an admin of).
 * Finished full implementation of any Email-related functionality such as:
-   * A user can now send an invitation to a friend via Email.
+   * Any user can now send an invitation to a friend via Email.
    * Send us mail through the 'Contact Us' page.
    * Notify all members of a list by email when all products are marked.
 * Improved our UI by adding custom buttons and a few other changes.  
