@@ -8,9 +8,10 @@ In order to log in to our system a person can choose between two ways:
 
 ####Manage Groups
 After the log in process, the user will have access to manage his own groups along with the functionality to:
-* Create groups.
-* Delete groups.*
+* Create group.
+* Delete group.*
 * Add and remove users to existing group.*
+* Change a group's name.*
 
 *Only if the user has the permission to do so.
 
@@ -21,13 +22,14 @@ After choosing a group, the user will be able to view the lists related to the s
 * Delete lists.*
 * Exit from a list (If the user isn't the admin of the list).
 * Add/Remove users to a list.*
+* Change a list's name.*
 
 *Only if the user has the permission to do so.
 
 ####Manage Products
 After choosing a list, the user will be able to view the products that are in the list. The user will be provided with the following functionality:
 
-* Add and remove products.*
+* Add and remove product.*
 * Mark products that already purchased. 
 
 *Only if the user has the permission to do so.
