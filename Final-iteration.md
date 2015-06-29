@@ -1,16 +1,5 @@
-### Iteration Goal
-* Testing & fixing bugs.
-* UI improvements.
-* Add leaveGroup/leaveList functionality.
-* Meeting with our customer.
-* Mailing system:
-   * Send mail when a person want to contact us.
-   * Add the option of invite friends by mail.
-   * Send mails to all members in a list when all products are marked.
-
 ### Iteration Result
 We successfully finished the implementation of all the desired goals we had for this iteration, among them:
-* A user can now leave a group or a list (a one that he's not an admin of).
 * Finished full implementation of any Email-related functionality such as:
    * Any user can now send an invitation to a friend via Email.
    * Send us mail through the 'Contact Us' page.
