@@ -30,4 +30,4 @@ Those were the main lessons we learned from our project: <br>
 ### About the Course
 There are a few issue that we would like to discuss: <br>
 * Homework (Private tasks) - During the semester we're full with other assignments along with our project, and we simply didn't had the time to complete all the given tasks. In addition, it felt like these tasks didn't contribute much to our knowledge.
-* The class exercises were good, but the timing was wrong. It happened that the exercise that related to certain iteration, came only after the iteration itself.
+* The class exercises were good, but the timing was wrong. It happened that an exercise related to a certain iteration, came only after that iteration ended. 
