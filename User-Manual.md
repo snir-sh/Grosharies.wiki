@@ -1,9 +1,7 @@
 ###Log In
 In order to log in to our system a person can choose between two ways:
-
-1. Log in using you're Google account via Google API.
-
-2. Log in using you're Facebook account via Facebook API.
+* Log in using you're Google account via Google API.
+* Log in using you're Facebook account via Facebook API.
 
 
 ###Manage Groups
