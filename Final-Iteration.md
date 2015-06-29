@@ -18,8 +18,8 @@ In each iteration we divided the tasks between the group members. By doing so we
 Another thing is that whenever someone encountered a bug or an error we immediately informed the person that been responsible to it, and if it was possible we fixed it right away.
 In case we complete all of our goals for this iteration, we'll try to implement functionalities that are optional and not mandatory.
 
-### Iteration Summary 
-
+### Iterations Summary 
+We usually accomplished our goals in the given time of two weeks for each iteration, but there were some issues we weren't able to resolve so fast, although we pushed our limits and did our best. What really helped us was the planning of each iteration, we planned carefully and accordingly to our time in the two weeks ahead of us, wrote it down on Github issues and HuBoard so we can keep track on our progress.
 
 ### Project Reflection  
 
