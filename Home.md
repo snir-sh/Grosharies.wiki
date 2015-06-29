@@ -23,7 +23,7 @@ Our project will allow multiple users to share a groceries list via web-applicat
 
 [Idea Document](https://www.dropbox.com/s/46n05sv15sqpdzh/Grosharies.docx?dl=0)
 
-[Presentation](https://www.dropbox.com/s/8exxknthtxqmnlq/Grosharies.pptx?dl=0)
+[Presentation](https://files.gitter.im/snir-sh/Grosharies/vYwm/Grosharies.pptx)
 
 [Inception Page](https://github.com/snir-sh/Grosharies/wiki/Inception)
 
