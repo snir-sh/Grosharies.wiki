@@ -13,7 +13,7 @@ We successfully finished the implementation of all the desired goals we had for 
 
 ### Team Work 
 Team work is key to success when working in a team.  <br>
-Through the development of our project we maintained good communications and always assisted each other when needed.
+Throughout the development of our project we maintained good communications and always assisted each other when needed.
 In each iteration we divided the tasks between the group members. By doing so we allowed each one of us to work on his assignment regardless of others progress, and in that we were able to keep up with our schedule. 
 Another thing is that whenever someone encountered a bug or an error we immediately informed the person that been responsible to it, and if it was possible we fixed it right away.
 In case we complete all of our goals for this iteration, we'll try to implement functionalities that are optional and not mandatory.
