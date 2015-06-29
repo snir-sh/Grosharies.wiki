@@ -12,9 +12,11 @@ We successfully finished the implementation of all the desired goals we had for 
 [Development](https://github.com/snir-sh/Grosharies/wiki/Development)
 
 ### Team Work 
-All issues are divided between all of our group members. In doing so we can help each other wih each task since each one of us has been in charge of different assignments during the project development. <br>
-In case we complete all of our major goals for this iteration, we will try implement more functionalities that are optional and not mandatory.
-
+Team work is key to success when working in a team.  <br>
+Through the development of our project we maintained good communications and always assisted each other when needed.
+In each iteration we divided the tasks between the group members. By doing so we allowed each one of us to work on his assignment regardless of others progress, and in that we were able to keep up with our schedule. 
+Another thing is that whenever someone encountered a bug or an error we immediately informed the person that been responsible to it, and if it was possible we fixed it right away.
+In case we complete all of our goals for this iteration, we'll try to implement functionalities that are optional and not mandatory.
 
 ### Iteration Summery 
 
