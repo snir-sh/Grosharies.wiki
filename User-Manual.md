@@ -1,35 +1,34 @@
 ####Log In
 In order to log in to our system a person can choose between two ways:
 
-1. Register and create a new account in our website. For doing that a user must fulfill a username and a password.
+1. Log in using you're Google account via Google API.
 
-2. Log in using you're Google account via Google API or by using you're Facebook account via Facebook API.
+2. Log in using you're Facebook account via Facebook API.
 
 
 ####Manage Groups
-After the log in process, the user will have access to manage his own groups, by all the operations bellow:
-
-1. Add and remove groups.
-
-2. Add and remove users to existing group.*
+After the log in process, the user will have access to manage his own groups along with the functionality to:
+* Create groups.
+* Delete groups.*
+* Add and remove users to existing group.*
 
 *Only if the user has the permission to do so.
 
 ####Manage Lists
-After choosing a group, the user will be able to view the lists related to the selected group. The user will be provided with the following operations:
+After choosing a group, the user will be able to view the lists related to the selected group. The user will be provided with the following functionality:
 
-1. Add and remove lists.*
-
-2. Exit from selected list.
+* Create new list.
+* Delete lists.*
+* Exit from a list (If the user isn't the admin of the list).
+* Add/Remove users to a list.*
 
 *Only if the user has the permission to do so.
 
 ####Manage Products
-After choosing a list, the user will be able to view the products that are in the list. The user will be provided with the following operations:
+After choosing a list, the user will be able to view the products that are in the list. The user will be provided with the following functionality:
 
-1. Add and remove products.*
-
-2. Add and remove users from the list.*
+* Add and remove products.*
+* Mark products that already purchased. 
 
 *Only if the user has the permission to do so.
 
@@ -50,4 +49,4 @@ After choosing a list, the user will be able to view the products that are in th
 **A.** Yes, but at the moment we don't have a mobile application, so you can access it through your browsers like Chrome/Firefox/Safari.
 
 **Q.** Can i leave a group even if i'm the manager? <br/>
-**A.** Yes, it is possible, but if you want to keep the group you will have to choose a new manager instead. Otherwise the group will be deleted permanently.
+**A.** No, a group manager cannot leave his group, but he can delete it instead if he wants to.
