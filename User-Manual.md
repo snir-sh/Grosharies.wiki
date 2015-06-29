@@ -1,4 +1,4 @@
-####Log In
+###Log In
 In order to log in to our system a person can choose between two ways:
 
 1. Log in using you're Google account via Google API.
@@ -6,7 +6,7 @@ In order to log in to our system a person can choose between two ways:
 2. Log in using you're Facebook account via Facebook API.
 
 
-####Manage Groups
+###Manage Groups
 After the log in process, the user will have access to manage his own groups along with the functionality to:
 * Create group.
 * Delete group.*
@@ -15,7 +15,7 @@ After the log in process, the user will have access to manage his own groups alo
 
 *Only if the user has the permission to do so.
 
-####Manage Lists
+###Manage Lists
 After choosing a group, the user will be able to view the lists related to the selected group. The user will be provided with the following functionality:
 
 * Create new list.
@@ -26,7 +26,7 @@ After choosing a group, the user will be able to view the lists related to the s
 
 *Only if the user has the permission to do so.
 
-####Manage Products
+###Manage Products
 After choosing a list, the user will be able to view the products that are in the list. The user will be provided with the following functionality:
 
 * Add and remove product.*
@@ -34,7 +34,7 @@ After choosing a list, the user will be able to view the products that are in th
 
 *Only if the user has the permission to do so.
 
-####FAQ
+###FAQ
 **Q.** How can I log in? <br/>
 **A.** You can choose to log in with your Google/Facebook account, or by supplying a Username and Password if already registered.
 
