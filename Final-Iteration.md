@@ -27,3 +27,6 @@ Those were the main lessons we learned from our project: <br>
 2. At first we thought "why are we doing all this planning?", in retrospect we believe that with more planning and designing our project's class diagrams, persistence, etc. we would have saved much more time in the implementation of our project. <br>
 3. The motivation was fundamentally high because of the common interest we had in the chosen subject, we were afraid to work so many people on one project at the beginning but after we started we realized that we all highly motivated and ready to work, the motivation was really helpful because we had so much to do and without it we would never made the effort to complete our goals.  
 
+### About the Course
+There are a few issue that we would like to discuss: <br>
+* Homework (Private tasks) - During the semester we're full with other assignments along with our project, and we simply didn't had the time to complete all the given tasks. In addition, it felt like these tasks didn't contribute much to our knowledge.
