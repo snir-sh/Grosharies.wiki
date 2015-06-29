@@ -1,10 +1,12 @@
 ###Technologies
 **We will implement our project by using:**
 * Python
-* C# 
+* Java Script
+* Django
+* Html
 * CSS
-* Google Database
-* Visual Studio
+* Google DataStore
+
 
 ###Product Distribution
 * Google App Engine
