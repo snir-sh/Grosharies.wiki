@@ -18,7 +18,7 @@ In each iteration we divided the tasks between the group members. By doing so we
 Another thing is that whenever someone encountered a bug or an error we immediately informed the person that been responsible to it, and if it was possible we fixed it right away.
 In case we complete all of our goals for this iteration, we'll try to implement functionalities that are optional and not mandatory.
 
-### Iteration Summery 
+### Iteration Summary 
 
 
 ### Project Reflection  
