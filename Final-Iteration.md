@@ -22,5 +22,8 @@ In case we complete all of our goals for this iteration, we'll try to implement 
 We usually accomplished our goals in the given time of two weeks for each iteration, but there were some issues we weren't able to resolve so fast, although we pushed our limits and did our best. What really helped us was the planning of each iteration, we planned carefully and accordingly to our time in the two weeks ahead of us, wrote it down on Github issues and HuBoard so we can keep track on our progress.
 
 ### Project Reflection  
-
+Those were the main lessons we learned from our project: <br>
+1. The most important aspect when trying to implement a big project is **Teamwork**, we learned, sometimes in the hard way that without teamwork the project is probably doomed. Our team collaborations and correspondence was our key to success. <br>
+2. At first we thought "why are we doing all this planning?", in retrospect we believe that with more planning and designing our project's class diagrams, persistence, etc. we would have saved much more time in the implementation of our project. <br>
+3. The motivation was fundamentally high because of the common interest we had in the chosen subject, we were afraid to work so many people on one project at the beginning but after we started we realized that we all highly motivated and ready to work, the motivation was really helpful because we had so much to do and without it we would never made the effort to complete our goals.  
 
