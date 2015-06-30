@@ -6,7 +6,7 @@
 * Html
 * CSS
 * Google DataStore
-
+* JQuery
 
 ###Product Distribution
 * Google App Engine
